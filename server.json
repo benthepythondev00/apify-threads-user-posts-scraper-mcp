@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/threads-user-posts-scraper",
+  "title": "Threads Scraper: User Posts, Replies & Profile, No Login",
+  "description": "Extract public Meta Threads posts, replies, reposts, profile metrics, and nested reply threads with UTC date windows via Apify, no login required.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-threads-user-posts-scraper-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://apify.com/benthepythondev/threads-user-posts-scraper",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=benthepythondev/threads-user-posts-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token, for example 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

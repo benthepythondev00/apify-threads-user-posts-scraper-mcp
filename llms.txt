@@ -1,0 +1,27 @@
+# Threads Scraper MCP Wrapper Kit for Apify
+
+> Zero-dependency MIT-licensed Node.js and Python MCP stdio server for Threads Scraper: User Posts, Replies & Profile, No Login on Apify. Extracts public Meta Threads posts, replies, reposts, profile metrics (followers, biography, bio_links, engagement_rate), and nested post reply threads with UTC date windows (postedAfter/postedBefore) and up to 43 structured fields per row without a Threads login, cookies, or headless browser.
+
+## Core Resources
+- [README](https://github.com/benthepythondev00/apify-threads-user-posts-scraper-mcp/blob/main/README.md): Overview, 5-tool catalog, client configs, live sample output, and Apify pay-per-event pricing.
+- [Node.js MCP Server](https://github.com/benthepythondev00/apify-threads-user-posts-scraper-mcp/blob/main/src/server.mjs): Zero-dependency Node.js >= 18 stdio JSON-RPC 2.0 MCP server.
+- [Python MCP Server](https://github.com/benthepythondev00/apify-threads-user-posts-scraper-mcp/blob/main/python/threads_user_posts_apify_mcp.py): Zero-dependency Python >= 3.10 stdio JSON-RPC 2.0 MCP server.
+- [Live Sample Output](https://github.com/benthepythondev00/apify-threads-user-posts-scraper-mcp/blob/main/examples/live-sample-posts.json): Verified live Apify dataset output from run 1cYgGtojPdoFhcNvg (dataset 8GBtQ9xLjaepaLXjo, 5 @natgeo posts).
+- [Official MCP Registry Manifest](https://github.com/benthepythondev00/apify-threads-user-posts-scraper-mcp/blob/main/server.json): server.json schema 2025-12-11.
+- [Apify Actor Page](https://apify.com/benthepythondev/threads-user-posts-scraper): Actor documentation, input schema, and pay-per-event pricing.
+- [Companion n8n and Make Templates](https://github.com/benthepythondev00/apify-threads-user-posts-scraper-n8n-make-templates): Ready-to-import n8n workflows and Make.com blueprints.
+
+## MCP Tools
+- `get_threads_posts`: Fetch public Threads posts for up to 500 @usernames or exact postUrls with optional UTC date windows (postedAfter/postedBefore).
+- `get_threads_profiles`: Fetch profile metadata (1 row per account) with followers, biography, bio_links, is_verified, last_post_at, recent_avg_likes, recent_avg_replies, and engagement_rate.
+- `get_threads_replies`: Fetch replies written by accounts (mode: replies) or reply threads under postUrls (mode: post_replies, with sort and includeNestedReplies).
+- `get_threads_reposts`: Fetch reposts by accounts with reposted_by and reposted_at timestamps.
+- `summarize_threads_account`: Aggregate per-account post counts, total and average likes/replies/reposts/quotes/shares, media counts, and top posts by likes.
+
+## Key Facts
+- Actor URL: https://apify.com/benthepythondev/threads-user-posts-scraper
+- Hosted Apify MCP: https://mcp.apify.com/?actors=benthepythondev/threads-user-posts-scraper
+- REST Endpoint: POST https://api.apify.com/v2/acts/benthepythondev~threads-user-posts-scraper/run-sync-get-dataset-items?clean=true&format=json
+- Authentication: Authorization: Bearer <APIFY_TOKEN>
+- License: MIT
+- Last verified: 2026-12-25

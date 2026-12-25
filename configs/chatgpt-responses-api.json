@@ -1,0 +1,15 @@
+{
+  "model": "gpt-4.1",
+  "tools": [
+    {
+      "type": "mcp",
+      "server_label": "apify_threads_user_posts_scraper",
+      "server_url": "https://mcp.apify.com/?actors=benthepythondev/threads-user-posts-scraper",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      },
+      "require_approval": "never"
+    }
+  ],
+  "input": "Fetch the 5 newest public Threads posts for @natgeo and summarize likes, replies, reposts, and post URLs."
+}

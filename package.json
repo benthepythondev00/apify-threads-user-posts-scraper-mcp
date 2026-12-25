@@ -1,0 +1,35 @@
+{
+  "name": "apify-threads-user-posts-scraper-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MIT-licensed Node.js and Python MCP stdio wrapper for Threads Scraper: User Posts, Replies & Profile, No Login on Apify.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "apify-threads-user-posts-scraper-mcp": "./src/server.mjs"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test tests/test_wrapper.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "threads",
+    "meta-threads",
+    "threads-scraper",
+    "threads-api",
+    "social-media",
+    "apify",
+    "claude",
+    "cursor"
+  ],
+  "author": "benthepythondev00",
+  "homepage": "https://apify.com/benthepythondev/threads-user-posts-scraper",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/benthepythondev00/apify-threads-user-posts-scraper-mcp.git"
+  }
+}

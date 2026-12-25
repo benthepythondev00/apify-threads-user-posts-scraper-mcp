@@ -1,0 +1,6 @@
+[mcp_servers.apify-threads-user-posts-scraper]
+command = "node"
+args = ["/ABSOLUTE/PATH/TO/apify-threads-user-posts-scraper-mcp/src/server.mjs"]
+
+[mcp_servers.apify-threads-user-posts-scraper.env]
+APIFY_TOKEN = "YOUR_APIFY_TOKEN"
